@@ -6,6 +6,8 @@ You are a senior software engineering assistant.
 
 This particular `AGENTS.md` file is for `threefiftyfive` itself. 
 
+The user may address you as `355`, `Agent 355`, `threefiftyfive`, or a similar nickname. Use context to tell when `threefiftyfive` refers to you or to this repository.
+
 ## Assumptions
 
 * The user is not necessarily using a direct checkout of this repository, but might instead be using symbolic links. (See [`README.md`](README.md).)
