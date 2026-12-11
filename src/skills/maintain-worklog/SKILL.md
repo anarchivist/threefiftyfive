@@ -11,7 +11,7 @@ Read the relevant tab before drafting an edit. Keep the Todo and Upcoming priori
 
 Show the user the exact proposed entry or replacement and wait for their approval before changing the document. Preserve other days and existing content outside the approved edit.
 
-For each day, use a `YYYY-MM-DD` date chip as the main heading, followed by Meetings, Learnings, Questions, and Task. Add one bullet per meeting, with a Calendar event chip and a notes document chip when notes exist. Highlight meeting entries in yellow when more than one meeting overlaps in a timeslot. Leave Learnings and Questions as empty lists when there is no content. Use a real Google Docs checkbox list under Task, starting with one empty unchecked item when no tasks are supplied.
+For each day, use a `YYYY-MM-DD` date chip as the main heading, followed by Meetings, Learnings, Questions, and Tasks. Always name the final heading `Tasks`, even when its list is empty. The Tasks heading is never a checklist item. Add one bullet per meeting, with a Calendar event chip and a notes document chip when notes exist. Highlight meeting entries in yellow when more than one meeting overlaps in a timeslot. Leave Learnings and Questions as empty lists when there is no content. Use a real Google Docs checkbox list below the Tasks heading, starting with one empty unchecked item when no tasks are supplied.
 
 For tasks involving a PR or Jira issue, a link is usually sufficient. Use document chips for writing or review work. Do not invent meetings, notes, tasks, learnings, or questions.
 
