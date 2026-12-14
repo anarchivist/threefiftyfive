@@ -5,7 +5,7 @@ description: Create and update weekly tabs and daily entries in the user's Googl
 
 # Maintain worklog
 
-Find the worklog for the relevant year in Google Drive. Use Google Workspace MCP tools for Drive, Docs, and Calendar. Do not use `gog`.
+Find the worklog for the relevant year in Google Drive. Use `gwscli drive`, `gwscli docs`, and `gwscli calendar` for the relevant operations. Inspect command help as needed, and filter large document responses to the relevant tab and fields without printing the full worklog. Do not use `gog`.
 
 Read the relevant tab before drafting an edit. Keep the Todo and Upcoming priorities tabs in place. Name weekly tabs `Week of YYYY-MM-DD` and place each new tab immediately above the previous week's tab. Add later working days to the existing weekly tab.
 
